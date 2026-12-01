@@ -6,6 +6,12 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Changed
+
+- Supports livekit-agents 1.8 and 1.9. The upper bound moves from `<1.8` to
+  `<1.10`, and both minors join the CI matrix. The unit, contract and LiveKit
+  hook tests pass unchanged on 1.8.13 and 1.9.0.
+
 ## [0.2.2] - 2026-09-01
 
 ### Fixed

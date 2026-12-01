@@ -9,7 +9,7 @@ PostgreSQL and pgvector. Your agent remembers what a caller told it last week.
 [![PyPI](https://img.shields.io/pypi/v/livekit-plugins-voicemem?color=22d3ee)](https://pypi.org/project/livekit-plugins-voicemem/)
 [![Python](https://img.shields.io/pypi/pyversions/livekit-plugins-voicemem?color=22d3ee)](https://pypi.org/project/livekit-plugins-voicemem/)
 [![License](https://img.shields.io/badge/license-Apache--2.0-f59e0b)](LICENSE)
-[![LiveKit Agents](https://img.shields.io/badge/livekit--agents-1.6%20%7C%201.7-f59e0b)](https://docs.livekit.io/agents/)
+[![LiveKit Agents](https://img.shields.io/badge/livekit--agents-1.6%20%E2%80%93%201.9-f59e0b)](https://docs.livekit.io/agents/)
 
 Every turn a caller speaks splits two ways. **Facts** are discrete and retrievable: they are
 allergic to shellfish, their manager is Priya. **Traits** are continuous and never stated
@@ -36,7 +36,7 @@ pip install "livekit-agents[deepgram,openai,silero,turn-detector]~=1.7"
 ```
 
 Requires PostgreSQL 14 or later with [pgvector](https://github.com/pgvector/pgvector) 0.8+,
-an OpenAI key, and LiveKit Agents 1.6 or 1.7.
+an OpenAI key, and LiveKit Agents 1.6 to 1.9.
 
 ## Set up the schema
 
