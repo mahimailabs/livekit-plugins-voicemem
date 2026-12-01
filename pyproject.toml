@@ -39,7 +39,7 @@ classifiers = [
 # already, and numpy is a dependency of livekit-agents itself. `tokenizers` is
 # the Rust tokenizer on purpose; `transformers` would be 52MB for the same job.
 dependencies = [
-    "livekit-agents>=1.6.0,<1.8",
+    "livekit-agents>=1.6.0,<1.10",
     "openai>=2.0,<4",
     "psycopg[binary,pool]>=3.2",
     # Split on the marker because onnxruntime dropped cp310 wheels at 1.24, and
